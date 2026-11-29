@@ -1064,9 +1064,9 @@
 <programme start="20261130003415 +0000" stop="20261130015910 +0000" channel="CCTV3.cn@SD"><title lang="zh">你好时光（第二季）-1</title></programme>
 <programme start="20261130015910 +0000" stop="20261130032755 +0000" channel="CCTV3.cn@SD"><title lang="zh">越战越勇-2026-28</title></programme>
 <programme start="20261130032755 +0000" stop="20261130050000 +0000" channel="CCTV3.cn@SD"><title lang="zh">开门大吉-2026-21</title></programme>
-<programme start="20261130050000 +0000" stop="20261130052155 +0000" channel="CCTV3.cn@SD"><title lang="zh">文化十分-2026-240</title></programme>
-<programme start="20261130052155 +0000" stop="20261130070225 +0000" channel="CCTV3.cn@SD"><title lang="zh">笑有新生2026-3</title></programme>
-<programme start="20261130070225 +0000" stop="20261130072925 +0000" channel="CCTV3.cn@SD"><title lang="zh">综艺喜乐汇-2026-1096 锦绣神州 歌曲集锦10</title></programme>
+<programme start="20261130050000 +0000" stop="20261130052510 +0000" channel="CCTV3.cn@SD"><title lang="zh">文化十分-2026-240</title></programme>
+<programme start="20261130052510 +0000" stop="20261130070725 +0000" channel="CCTV3.cn@SD"><title lang="zh">笑有新生2026-3</title></programme>
+<programme start="20261130070725 +0000" stop="20261130072925 +0000" channel="CCTV3.cn@SD"><title lang="zh">综艺喜乐汇-2026-1100 锦绣神州 歌曲集锦14</title></programme>
 <programme start="20261130072925 +0000" stop="20261130090315 +0000" channel="CCTV3.cn@SD"><title lang="zh">全民畅舞-12</title></programme>
 <programme start="20261130090315 +0000" stop="20261130100515 +0000" channel="CCTV3.cn@SD"><title lang="zh">综艺喜乐汇-2026-620</title></programme>
 <programme start="20261130100515 +0000" stop="20261130113000 +0000" channel="CCTV3.cn@SD"><title lang="zh">越战越勇-2026-20</title></programme>
@@ -1240,8 +1240,8 @@
 <programme start="20261129021500 +0000" stop="20261129023000 +0000" channel="CCTV5.cn@SD"><title lang="zh">实况录像-2026/2027赛季斯诺克国际锦标赛 塔猜亚的147</title></programme>
 <programme start="20261129023000 +0000" stop="20261129030000 +0000" channel="CCTV5.cn@SD"><title lang="zh">2026/2027英格兰足球超级联赛-第11轮集锦（4K）</title></programme>
 <programme start="20261129030000 +0000" stop="20261129043100 +0000" channel="CCTV5.cn@SD"><title lang="zh">2026年国际乒联混合团体世界杯- 第一阶段（中国队-巴西队）</title></programme>
-<programme start="20261129043100 +0000" stop="20261129053000 +0000" channel="CCTV5.cn@SD"><title lang="zh">体坛快讯</title></programme>
-<programme start="20261129053000 +0000" stop="20261129061500 +0000" channel="CCTV5.cn@SD"><title lang="zh">2026年世界职业拳王争霸赛-2026.11.29</title></programme>
+<programme start="20261129043100 +0000" stop="20261129050200 +0000" channel="CCTV5.cn@SD"><title lang="zh">体坛快讯</title></programme>
+<programme start="20261129050200 +0000" stop="20261129061500 +0000" channel="CCTV5.cn@SD"><title lang="zh">2026年世界职业拳王争霸赛-2026.11.29</title></programme>
 <programme start="20261129061500 +0000" stop="20261129074500 +0000" channel="CCTV5.cn@SD"><title lang="zh">实况录像-2026/2027赛季斯诺克英国锦标赛 第一轮（录播）1</title></programme>
 <programme start="20261129074500 +0000" stop="20261129100000 +0000" channel="CCTV5.cn@SD"><title lang="zh">2026/2027赛季短道速滑世界巡回赛（中国上海站）-女子500米决赛等</title></programme>
 <programme start="20261129100000 +0000" stop="20261129103000 +0000" channel="CCTV5.cn@SD"><title lang="zh">体育新闻</title></programme>
@@ -1258,19 +1258,20 @@
 <programme start="20261129230000 +0000" stop="20261130000300 +0000" channel="CCTV5.cn@SD"><title lang="zh">体坛晨报</title></programme>
 <programme start="20261130000300 +0000" stop="20261130003100 +0000" channel="CCTV5.cn@SD"><title lang="zh">2026年国际篮联三人篮球世界巡回赛-迪拜站（4K）</title></programme>
 <programme start="20261130003100 +0000" stop="20261130020000 +0000" channel="CCTV5.cn@SD"><title lang="zh">国际足球赛场-26-27赛季英超联赛第12轮 曼联-布伦特福德（4K）</title></programme>
-<programme start="20261130020000 +0000" stop="20261130035500 +0000" channel="CCTV5.cn@SD"><title lang="zh">2026年国际乒联混合团体世界杯- 第一阶段3</title></programme>
+<programme start="20261130020000 +0000" stop="20261130033000 +0000" channel="CCTV5.cn@SD"><title lang="zh">实况录像-2026年ATP年终总决赛 决赛</title></programme>
+<programme start="20261130033000 +0000" stop="20261130035500 +0000" channel="CCTV5.cn@SD"><title lang="zh">实况录像-2026年世界体操锦标赛 25分钟版</title></programme>
 <programme start="20261130035500 +0000" stop="20261130040000 +0000" channel="CCTV5.cn@SD"><title lang="zh">健身动起来</title></programme>
 <programme start="20261130040000 +0000" stop="20261130043500 +0000" channel="CCTV5.cn@SD"><title lang="zh">体坛快讯</title></programme>
 <programme start="20261130043500 +0000" stop="20261130045800 +0000" channel="CCTV5.cn@SD"><title lang="zh">艺术里的奥林匹克(4K)</title></programme>
 <programme start="20261130045800 +0000" stop="20261130063000 +0000" channel="CCTV5.cn@SD"><title lang="zh">实况录像-2026/2027赛季花样滑冰大奖赛 日本站 1</title></programme>
-<programme start="20261130063000 +0000" stop="20261130073100 +0000" channel="CCTV5.cn@SD"><title lang="zh">2026/2027赛季国际马联场地障碍世界杯-斯图加特站（4K）</title></programme>
-<programme start="20261130073100 +0000" stop="20261130085500 +0000" channel="CCTV5.cn@SD"><title lang="zh">实况录像-2027年男篮世界杯亚洲区预选赛 黎巴嫩队—中国队</title></programme>
-<programme start="20261130085500 +0000" stop="20261130090000 +0000" channel="CCTV5.cn@SD"><title lang="zh">健身动起来</title></programme>
-<programme start="20261130090000 +0000" stop="20261130100000 +0000" channel="CCTV5.cn@SD"><title lang="zh">运动一起赢</title></programme>
-<programme start="20261130100000 +0000" stop="20261130103000 +0000" channel="CCTV5.cn@SD"><title lang="zh">体育新闻</title></programme>
-<programme start="20261130103000 +0000" stop="20261130113000 +0000" channel="CCTV5.cn@SD"><title lang="zh">天下足球</title></programme>
-<programme start="20261130113000 +0000" stop="20261130133000 +0000" channel="CCTV5.cn@SD"><title lang="zh">2026年国际乒联混合团体世界杯- 第一阶段4</title></programme>
-<programme start="20261130133000 +0000" stop="20261130143000 +0000" channel="CCTV5.cn@SD"><title lang="zh">2026/2027赛季斯诺克英国锦标赛-第1轮1</title></programme>
+<programme start="20261130063000 +0000" stop="20261130073000 +0000" channel="CCTV5.cn@SD"><title lang="zh">2026/2027赛季国际马联场地障碍世界杯-斯图加特站（4K）</title></programme>
+<programme start="20261130073000 +0000" stop="20261130082500 +0000" channel="CCTV5.cn@SD"><title lang="zh">实况录像-2026年世界举重锦标赛 1</title></programme>
+<programme start="20261130082500 +0000" stop="20261130083000 +0000" channel="CCTV5.cn@SD"><title lang="zh">健身动起来</title></programme>
+<programme start="20261130083000 +0000" stop="20261130093000 +0000" channel="CCTV5.cn@SD"><title lang="zh">运动一起赢</title></programme>
+<programme start="20261130093000 +0000" stop="20261130113000 +0000" channel="CCTV5.cn@SD"><title lang="zh">2026年国际乒联混合团体世界杯- 第一阶段（中国队-中国香港队）</title></programme>
+<programme start="20261130113000 +0000" stop="20261130120000 +0000" channel="CCTV5.cn@SD"><title lang="zh">体育新闻</title></programme>
+<programme start="20261130120000 +0000" stop="20261130130000 +0000" channel="CCTV5.cn@SD"><title lang="zh">天下足球</title></programme>
+<programme start="20261130130000 +0000" stop="20261130143000 +0000" channel="CCTV5.cn@SD"><title lang="zh">2026/2027赛季斯诺克英国锦标赛-第1轮1</title></programme>
 <programme start="20261130143000 +0000" stop="20261130145000 +0000" channel="CCTV5.cn@SD"><title lang="zh">体育世界</title></programme>
 <programme start="20261130145000 +0000" stop="20261130155900 +0000" channel="CCTV5.cn@SD"><title lang="zh">2026/2027赛季斯诺克英国锦标赛-第1轮1</title></programme>
 <programme start="20261128160500 +0000" stop="20261128170600 +0000" channel="CCTV5Plus.cn@SD"><title lang="zh">实况录像-2026年蹦床世界杯 德国科特布斯站</title></programme>
@@ -1302,7 +1303,8 @@
 <programme start="20261130060000 +0000" stop="20261130072900 +0000" channel="CCTV5Plus.cn@SD"><title lang="zh">2026/2027赛季欧洲篮球联赛-第14轮（巴塞罗那—费内巴切）（4K）</title></programme>
 <programme start="20261130072900 +0000" stop="20261130083000 +0000" channel="CCTV5Plus.cn@SD"><title lang="zh">实况录像-2026/2027赛季短道速滑世界巡回赛 韩国首尔站 1</title></programme>
 <programme start="20261130083000 +0000" stop="20261130093000 +0000" channel="CCTV5Plus.cn@SD"><title lang="zh">实况录像-2026年世界举重锦标赛 1</title></programme>
-<programme start="20261130093000 +0000" stop="20261130113000 +0000" channel="CCTV5Plus.cn@SD"><title lang="zh">2026年国际乒联混合团体世界杯-第一阶段7</title></programme>
+<programme start="20261130093000 +0000" stop="20261130100000 +0000" channel="CCTV5Plus.cn@SD"><title lang="zh">实况录像-2026年世界体操锦标赛 25分钟版</title></programme>
+<programme start="20261130100000 +0000" stop="20261130113000 +0000" channel="CCTV5Plus.cn@SD"><title lang="zh">实况录像-2026年ATP年终总决赛 决赛</title></programme>
 <programme start="20261130113000 +0000" stop="20261130123000 +0000" channel="CCTV5Plus.cn@SD"><title lang="zh">实况录像-2026/2027赛季速度滑冰世界杯 日本带广站 1</title></programme>
 <programme start="20261130123000 +0000" stop="20261130143500 +0000" channel="CCTV5Plus.cn@SD"><title lang="zh">2026国际足联U17世界杯-1/16决赛4</title></programme>
 <programme start="20261130143500 +0000" stop="20261130155900 +0000" channel="CCTV5Plus.cn@SD"><title lang="zh">实况录像-2027年男篮世界杯亚洲区预选赛 黎巴嫩队—中国队</title></programme>
@@ -1621,22 +1623,22 @@
 <programme start="20261129155055 +0000" stop="20261129155900 +0000" channel="CCTV11.cn@SD"><title lang="zh">承欢记第21集</title></programme>
 <programme start="20261129164125 +0000" stop="20261129171225 +0000" channel="CCTV11.cn@SD"><title lang="zh">青春戏苑-2026-309豫剧《唐知县审诰命》专辑1</title></programme>
 <programme start="20261129171225 +0000" stop="20261129220630 +0000" channel="CCTV11.cn@SD"><title lang="zh">再见</title></programme>
-<programme start="20261129220630 +0000" stop="20261129232100 +0000" channel="CCTV11.cn@SD"><title lang="zh">青春戏苑-2026-235青春遇见古戏楼（二）</title></programme>
-<programme start="20261129232100 +0000" stop="20261130003600 +0000" channel="CCTV11.cn@SD"><title lang="zh">青春戏苑-2026-10龙腾四海（下）</title></programme>
-<programme start="20261130003600 +0000" stop="20261130010800 +0000" channel="CCTV11.cn@SD"><title lang="zh">青春戏苑-2026-309豫剧《唐知县审诰命》专辑1</title></programme>
-<programme start="20261130010800 +0000" stop="20261130012310 +0000" channel="CCTV11.cn@SD"><title lang="zh">青春戏苑-2026-347四时花开-牡丹篇（编辑版）</title></programme>
-<programme start="20261130012310 +0000" stop="20261130035155 +0000" channel="CCTV11.cn@SD"><title lang="zh">青春戏苑-2026-36 京剧《乾坤福寿镜》</title></programme>
-<programme start="20261130035155 +0000" stop="20261130044225 +0000" channel="CCTV11.cn@SD"><title lang="zh">狂飙第9集</title></programme>
-<programme start="20261130044225 +0000" stop="20261130053255 +0000" channel="CCTV11.cn@SD"><title lang="zh">狂飙第10集</title></programme>
-<programme start="20261130053255 +0000" stop="20261130065155 +0000" channel="CCTV11.cn@SD"><title lang="zh">一鸣惊人-2026-23</title></programme>
-<programme start="20261130065155 +0000" stop="20261130091635 +0000" channel="CCTV11.cn@SD"><title lang="zh">越剧电影-碧玉簪</title></programme>
-<programme start="20261130091635 +0000" stop="20261130100705 +0000" channel="CCTV11.cn@SD"><title lang="zh">天龙八部第34集</title></programme>
-<programme start="20261130100705 +0000" stop="20261130110335 +0000" channel="CCTV11.cn@SD"><title lang="zh">天龙八部第35集</title></programme>
-<programme start="20261130110335 +0000" stop="20261130113335 +0000" channel="CCTV11.cn@SD"><title lang="zh">青春戏苑-2026-310豫剧《唐知县审诰命》专辑2</title></programme>
-<programme start="20261130113335 +0000" stop="20261130135025 +0000" channel="CCTV11.cn@SD"><title lang="zh">中国京剧音配像精粹-2026-35京剧《望江亭》（修复版）</title></programme>
-<programme start="20261130135025 +0000" stop="20261130144055 +0000" channel="CCTV11.cn@SD"><title lang="zh">承欢记22/37</title></programme>
-<programme start="20261130144055 +0000" stop="20261130153125 +0000" channel="CCTV11.cn@SD"><title lang="zh">承欢记第23集</title></programme>
-<programme start="20261130153125 +0000" stop="20261130155900 +0000" channel="CCTV11.cn@SD"><title lang="zh">承欢记第24集</title></programme>
+<programme start="20261129220630 +0000" stop="20261129231725 +0000" channel="CCTV11.cn@SD"><title lang="zh">青春戏苑-2026-235青春遇见古戏楼（二）</title></programme>
+<programme start="20261129231725 +0000" stop="20261130003225 +0000" channel="CCTV11.cn@SD"><title lang="zh">青春戏苑-2026-10龙腾四海（下）</title></programme>
+<programme start="20261130003225 +0000" stop="20261130010425 +0000" channel="CCTV11.cn@SD"><title lang="zh">青春戏苑-2026-309豫剧《唐知县审诰命》专辑1</title></programme>
+<programme start="20261130010425 +0000" stop="20261130011935 +0000" channel="CCTV11.cn@SD"><title lang="zh">青春戏苑-2026-347四时花开-牡丹篇（编辑版）</title></programme>
+<programme start="20261130011935 +0000" stop="20261130034820 +0000" channel="CCTV11.cn@SD"><title lang="zh">青春戏苑-2026-36 京剧《乾坤福寿镜》</title></programme>
+<programme start="20261130034820 +0000" stop="20261130043850 +0000" channel="CCTV11.cn@SD"><title lang="zh">狂飙第9集</title></programme>
+<programme start="20261130043850 +0000" stop="20261130052920 +0000" channel="CCTV11.cn@SD"><title lang="zh">狂飙第10集</title></programme>
+<programme start="20261130052920 +0000" stop="20261130064820 +0000" channel="CCTV11.cn@SD"><title lang="zh">一鸣惊人-2026-23</title></programme>
+<programme start="20261130064820 +0000" stop="20261130091300 +0000" channel="CCTV11.cn@SD"><title lang="zh">越剧电影-碧玉簪</title></programme>
+<programme start="20261130091300 +0000" stop="20261130100330 +0000" channel="CCTV11.cn@SD"><title lang="zh">天龙八部第34集</title></programme>
+<programme start="20261130100330 +0000" stop="20261130110000 +0000" channel="CCTV11.cn@SD"><title lang="zh">天龙八部第35集</title></programme>
+<programme start="20261130110000 +0000" stop="20261130113000 +0000" channel="CCTV11.cn@SD"><title lang="zh">青春戏苑-2026-310豫剧《唐知县审诰命》专辑2</title></programme>
+<programme start="20261130113000 +0000" stop="20261130134650 +0000" channel="CCTV11.cn@SD"><title lang="zh">中国京剧音配像精粹-2026-35京剧《望江亭》（修复版）</title></programme>
+<programme start="20261130134650 +0000" stop="20261130143720 +0000" channel="CCTV11.cn@SD"><title lang="zh">承欢记第22集</title></programme>
+<programme start="20261130143720 +0000" stop="20261130152750 +0000" channel="CCTV11.cn@SD"><title lang="zh">承欢记第23集</title></programme>
+<programme start="20261130152750 +0000" stop="20261130155900 +0000" channel="CCTV11.cn@SD"><title lang="zh">承欢记第24集</title></programme>
 <programme start="20261128164700 +0000" stop="20261128171800 +0000" channel="CCTV12.cn@SD"><title lang="zh">现在开庭-2026-79</title></programme>
 <programme start="20261128171800 +0000" stop="20261128180900 +0000" channel="CCTV12.cn@SD"><title lang="zh">普法剧场2026-332</title></programme>
 <programme start="20261128180900 +0000" stop="20261128220000 +0000" channel="CCTV12.cn@SD"><title lang="zh">再见</title></programme>
